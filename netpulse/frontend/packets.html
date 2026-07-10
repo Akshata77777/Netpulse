@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Packet Explorer · NetPulse</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="stylesheet" href="assets/css/components.css" />
+  <link rel="stylesheet" href="assets/css/dark-mode.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-mark"></div>
+        <div>
+          <div class="brand-name">NetPulse</div>
+          <span class="brand-tag">Traffic Monitor</span>
+        </div>
+      </div>
+
+      <nav class="nav-group">
+        <span class="nav-label">Monitor</span>
+        <a href="dashboard.html" class="nav-link">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/></svg>
+          Dashboard
+        </a>
+        <a href="packets.html" class="nav-link">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 12h4l2-6 4 12 2-6h6"/></svg>
+          Packet Explorer
+        </a>
+        <a href="analytics.html" class="nav-link">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 20V10M12 20V4M20 20v-7"/></svg>
+          Analytics
+        </a>
+        <a href="alerts.html" class="nav-link">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3l9 16H3l9-16z"/><path d="M12 10v4M12 17h.01"/></svg>
+          Alerts
+        </a>
+      </nav>
+
+      <nav class="nav-group">
+        <span class="nav-label">System</span>
+        <a href="reports.html" class="nav-link">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 3h9l5 5v13H6z"/><path d="M14 3v5h5"/></svg>
+          Reports
+        </a>
+        <a href="settings.html" class="nav-link">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.6 1.6 0 00.3 1.8l.1.1a2 2 0 11-2.8 2.8l-.1-.1a1.6 1.6 0 00-1.8-.3 1.6 1.6 0 00-1 1.5V21a2 2 0 11-4 0v-.2a1.6 1.6 0 00-1-1.5 1.6 1.6 0 00-1.8.3l-.1.1a2 2 0 11-2.8-2.8l.1-.1a1.6 1.6 0 00.3-1.8 1.6 1.6 0 00-1.5-1H3a2 2 0 110-4h.2a1.6 1.6 0 001.5-1 1.6 1.6 0 00-.3-1.8l-.1-.1a2 2 0 112.8-2.8l.1.1a1.6 1.6 0 001.8.3H9a1.6 1.6 0 001-1.5V3a2 2 0 114 0v.2a1.6 1.6 0 001 1.5 1.6 1.6 0 001.8-.3l.1-.1a2 2 0 112.8 2.8l-.1.1a1.6 1.6 0 00-.3 1.8V9a1.6 1.6 0 001.5 1H21a2 2 0 110 4h-.2a1.6 1.6 0 00-1.5 1z"/></svg>
+          Settings
+        </a>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="capture-status">
+          <span class="dot-live"></span>
+          <span id="capture-status-text">Connecting…</span>
+        </div>
+      </div>
+    </aside>
+    <header class="topbar">
+      <div class="topbar-title">
+        <button id="menu-toggle" class="icon-btn" style="display:none;">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        </button>
+        <div>
+          <h1>Packet Explorer</h1>
+          <p>Search, filter, and inspect every captured packet</p>
+        </div>
+      </div>
+      <div class="topbar-actions">
+        <button id="notif-bell" class="icon-btn">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M18 8a6 6 0 00-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.7 21a2 2 0 01-3.4 0"/></svg>
+          <span id="notif-dot" class="notif-dot"></span>
+        </button>
+        <div id="notif-popup" class="notif-popup"></div>
+        <label class="switch" title="Toggle theme">
+          <input type="checkbox" id="theme-toggle" />
+          <span class="switch-track"></span>
+        </label>
+        <div class="avatar-chip" id="logout-btn" title="Sign out">
+          <span class="avatar-circle">NP</span>
+          <span>Sign out</span>
+        </div>
+      </div>
+    </header>
+    <main class="main-content">
+      <div class="pulse-sweep"></div>
+
+      <form id="packet-filter-form" class="panel" style="margin-bottom:16px;">
+        <div class="panel-header">
+          <h3>Search &amp; Filter</h3>
+          <span id="result-count" class="mono" style="color:var(--text-muted); font-size:12px;"></span>
+        </div>
+        <div class="filter-bar">
+          <div class="field">
+            <label for="f-src-ip">Source IP</label>
+            <input type="text" id="f-src-ip" name="src_ip" placeholder="192.168.1.1" />
+          </div>
+          <div class="field">
+            <label for="f-dst-ip">Destination IP</label>
+            <input type="text" id="f-dst-ip" name="dst_ip" placeholder="8.8.8.8" />
+          </div>
+          <div class="field">
+            <label for="f-protocol">Protocol</label>
+            <select id="f-protocol" name="protocol">
+              <option value="">All</option>
+              <option value="TCP">TCP</option>
+              <option value="UDP">UDP</option>
+              <option value="HTTP">HTTP</option>
+              <option value="DNS">DNS</option>
+              <option value="ICMP">ICMP</option>
+              <option value="ARP">ARP</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="f-src-port">Source Port</label>
+            <input type="number" id="f-src-port" name="src_port" placeholder="Any" />
+          </div>
+          <div class="field">
+            <label for="f-dst-port">Destination Port</label>
+            <input type="number" id="f-dst-port" name="dst_port" placeholder="Any" />
+          </div>
+          <div class="field">
+            <label for="f-min-size">Min Size (bytes)</label>
+            <input type="number" id="f-min-size" name="min_size" placeholder="0" />
+          </div>
+          <div class="field">
+            <label for="f-max-size">Max Size (bytes)</label>
+            <input type="number" id="f-max-size" name="max_size" placeholder="65535" />
+          </div>
+          <div class="field">
+            <label for="f-start-time">Start Time</label>
+            <input type="datetime-local" id="f-start-time" name="start_time" />
+          </div>
+          <div class="field">
+            <label for="f-end-time">End Time</label>
+            <input type="datetime-local" id="f-end-time" name="end_time" />
+          </div>
+        </div>
+        <div style="display:flex; gap:10px; align-items:center; flex-wrap:wrap;">
+          <button type="submit" class="btn btn-primary">Apply Filters</button>
+          <button type="button" id="reset-filters" class="btn btn-secondary">Reset</button>
+          <select id="sort-by" class="field" style="width:auto; padding:10px 12px; border-radius:6px; border:1px solid var(--border-hairline); background:var(--bg-panel-alt); color:var(--text-primary);">
+            <option value="timestamp">Sort: Timestamp</option>
+            <option value="size">Sort: Size</option>
+            <option value="src_ip">Sort: Source IP</option>
+            <option value="dst_ip">Sort: Destination IP</option>
+            <option value="protocol">Sort: Protocol</option>
+          </select>
+          <button type="button" id="sort-order-btn" class="btn btn-ghost">↓ Newest first</button>
+          <label style="display:flex; align-items:center; gap:8px; margin-left:auto; font-size:12.5px; color:var(--text-secondary);">
+            <label class="switch"><input type="checkbox" id="live-toggle" /><span class="switch-track"></span></label>
+            Live tail (page 1 only)
+          </label>
+        </div>
+      </form>
+
+      <div class="panel">
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Timestamp</th><th>Src IP</th><th>Src Port</th><th>Dst IP</th><th>Dst Port</th>
+                <th>Protocol</th><th>Size</th><th>TTL</th><th>TCP Flags</th>
+              </tr>
+            </thead>
+            <tbody id="packets-table-body">
+              <tr><td colspan="9"><div class="loading-overlay"><span class="spinner"></span> Loading packets…</div></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="pagination">
+          <span id="pagination-info">Page 1</span>
+          <div class="pagination-controls">
+            <button id="prev-page" class="btn btn-secondary">Previous</button>
+            <button id="next-page" class="btn btn-secondary">Next</button>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script src="assets/js/api.js"></script>
+  <script src="assets/js/utils.js"></script>
+  <script src="assets/js/websocket.js"></script>
+  <script src="assets/js/common.js"></script>
+  <script src="assets/js/packets.js"></script>
+</body>
+</html>

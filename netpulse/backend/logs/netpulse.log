@@ -1,0 +1,1147 @@
+2026-07-07 21:48:15 | INFO     | netpulse.main | Starting NetPulse in development mode
+2026-07-07 22:14:20 | INFO     | netpulse.main | Starting NetPulse in development mode
+2026-07-07 22:14:20 | INFO     | netpulse.capture | Starting packet capture on interface 'eth0'
+2026-07-07 22:14:20 | INFO     | netpulse.capture | Packet capture stopped.
+2026-07-07 22:23:15 | INFO     | netpulse.main | Starting NetPulse in development mode
+2026-07-07 22:23:15 | INFO     | netpulse.capture | Starting packet capture on interface 'eth0'
+2026-07-07 22:23:15 | ERROR    | netpulse.capture | Capture interface error: Error opening adapter: The filename, directory name, or volume label syntax is incorrect.  (123). Falling back to no-op capture.
+2026-07-07 22:23:15 | INFO     | netpulse.capture | Packet capture stopped.
+2026-07-07 22:28:11 | INFO     | netpulse.main | Shutting down NetPulse...
+2026-07-07 22:31:32 | INFO     | netpulse.main | Starting NetPulse in development mode
+2026-07-07 22:31:32 | WARNING  | netpulse.main | Packet capture disabled via CAPTURE_ENABLED=false
+2026-07-07 22:38:56 | INFO     | netpulse.http | 127.0.0.1 "OPTIONS /api/auth/login" 200 0.7ms
+2026-07-07 22:38:56 | INFO     | netpulse.http | 127.0.0.1 "POST /api/auth/login" 401 30.2ms
+2026-07-07 22:39:14 | INFO     | netpulse.http | 127.0.0.1 "POST /api/auth/login" 401 7.8ms
+2026-07-07 22:40:37 | INFO     | netpulse.http | 127.0.0.1 "GET /docs" 200 1.0ms
+2026-07-07 22:40:39 | INFO     | netpulse.http | 127.0.0.1 "GET /openapi.json" 200 54.7ms
+2026-07-07 22:43:04 | INFO     | netpulse.http | 127.0.0.1 "POST /api/auth/register" 201 623.5ms
+2026-07-07 22:45:27 | INFO     | netpulse.http | 127.0.0.1 "POST /api/auth/login" 200 593.8ms
+2026-07-07 22:46:11 | INFO     | netpulse.http | 127.0.0.1 "POST /api/auth/login" 200 575.7ms
+2026-07-07 22:46:12 | INFO     | netpulse.http | 127.0.0.1 "OPTIONS /api/dashboard" 200 0.5ms
+2026-07-07 22:46:12 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 48.8ms
+2026-07-07 22:46:12 | INFO     | netpulse.websocket | WebSocket client connected. Total clients: 1
+2026-07-07 22:46:27 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 23.8ms
+2026-07-07 22:46:42 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 28.9ms
+2026-07-07 22:46:57 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 24.8ms
+2026-07-07 22:47:12 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 25.9ms
+2026-07-07 22:47:27 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 28.6ms
+2026-07-07 22:47:42 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 47.6ms
+2026-07-07 22:47:57 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 44.3ms
+2026-07-07 22:48:12 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 26.4ms
+2026-07-07 22:48:27 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 29.9ms
+2026-07-07 22:48:42 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 28.3ms
+2026-07-07 22:48:57 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 43.6ms
+2026-07-07 22:49:12 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 30.1ms
+2026-07-07 22:49:27 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 30.1ms
+2026-07-07 22:49:42 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 30.0ms
+2026-07-07 22:49:57 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 29.6ms
+2026-07-07 22:50:12 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 26.0ms
+2026-07-07 22:50:27 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 34.4ms
+2026-07-07 22:50:42 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 28.3ms
+2026-07-07 22:50:57 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 26.2ms
+2026-07-07 22:51:12 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 29.7ms
+2026-07-07 22:51:27 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 74.9ms
+2026-07-07 22:51:42 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 27.1ms
+2026-07-07 22:51:57 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 26.8ms
+2026-07-07 22:52:12 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 35.8ms
+2026-07-07 22:52:27 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 28.4ms
+2026-07-07 22:52:42 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 28.1ms
+2026-07-07 22:52:57 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 29.7ms
+2026-07-07 22:53:12 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 23.9ms
+2026-07-07 22:53:27 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 25.9ms
+2026-07-07 22:53:43 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 26.3ms
+2026-07-07 22:53:57 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 29.3ms
+2026-07-07 22:54:13 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 26.8ms
+2026-07-07 22:54:26 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 22:54:26 | INFO     | netpulse.main | Shutting down NetPulse...
+2026-07-07 22:54:37 | INFO     | netpulse.main | Starting NetPulse in development mode
+2026-07-07 22:54:37 | INFO     | netpulse.capture | Starting packet capture on interface '{436152A0-D945-4112-BA4D-CE697C8F57D0}'
+2026-07-07 22:54:37 | ERROR    | netpulse.capture | Capture interface error: Error opening adapter: The filename, directory name, or volume label syntax is incorrect.  (123). Falling back to no-op capture.
+2026-07-07 22:54:37 | INFO     | netpulse.capture | Packet capture stopped.
+2026-07-07 22:54:37 | INFO     | netpulse.websocket | WebSocket client connected. Total clients: 1
+2026-07-07 22:54:50 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 97.7ms
+2026-07-07 22:55:50 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 29.2ms
+2026-07-07 22:56:50 | INFO     | netpulse.http | 127.0.0.1 "OPTIONS /api/dashboard" 200 0.5ms
+2026-07-07 22:56:50 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 28.1ms
+2026-07-07 22:57:50 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 37.4ms
+2026-07-07 22:58:50 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 31.1ms
+2026-07-07 22:59:49 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 31.1ms
+2026-07-07 23:00:50 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 28.9ms
+2026-07-07 23:01:49 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 24.0ms
+2026-07-07 23:02:50 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 21.8ms
+2026-07-07 23:03:49 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 26.4ms
+2026-07-07 23:04:50 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:04:50 | INFO     | netpulse.main | Shutting down NetPulse...
+2026-07-07 23:09:16 | INFO     | netpulse.main | Starting NetPulse in development mode
+2026-07-07 23:09:17 | INFO     | netpulse.capture | Starting packet capture on interface '{436152A0-D945-4112-BA4D-CE697C8F57D0}'
+2026-07-07 23:09:17 | ERROR    | netpulse.capture | Capture interface error: Error opening adapter: The filename, directory name, or volume label syntax is incorrect.  (123). Falling back to no-op capture.
+2026-07-07 23:09:17 | INFO     | netpulse.capture | Packet capture stopped.
+2026-07-07 23:09:22 | INFO     | netpulse.websocket | WebSocket client connected. Total clients: 1
+2026-07-07 23:09:50 | INFO     | netpulse.http | 127.0.0.1 "OPTIONS /api/dashboard" 200 0.9ms
+2026-07-07 23:09:50 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 85.3ms
+2026-07-07 23:10:49 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 26.6ms
+2026-07-07 23:11:33 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:11:33 | INFO     | netpulse.main | Shutting down NetPulse...
+2026-07-07 23:18:11 | INFO     | netpulse.main | Starting NetPulse in development mode
+2026-07-07 23:18:11 | INFO     | netpulse.capture | Operating System : Windows
+2026-07-07 23:18:11 | INFO     | netpulse.capture | Capture Interface: Wi-Fi 2
+2026-07-07 23:18:11 | INFO     | netpulse.capture | Capture Filter   : ''
+2026-07-07 23:18:11 | INFO     | netpulse.capture | Starting packet capture...
+2026-07-07 23:18:22 | INFO     | netpulse.websocket | WebSocket client connected. Total clients: 1
+2026-07-07 23:18:39 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 192.168.1.223 opened 51 connections (possible scan/DoS)
+2026-07-07 23:18:40 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 80.0ms
+2026-07-07 23:18:45 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 104.18.32.47 opened 51 connections (possible scan/DoS)
+2026-07-07 23:18:45 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 41.2ms
+2026-07-07 23:18:49 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 34.2ms
+2026-07-07 23:18:55 | WARNING  | netpulse.alerts | ALERT [low] large_packet: Large packet detected (2878 bytes) from 104.18.32.47
+2026-07-07 23:18:56 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 38.8ms
+2026-07-07 23:19:10 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 192.168.1.223 opened 407 connections (possible scan/DoS)
+2026-07-07 23:19:10 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 38.9ms
+2026-07-07 23:19:16 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 104.18.32.47 opened 309 connections (possible scan/DoS)
+2026-07-07 23:19:16 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 30.4ms
+2026-07-07 23:19:37 | WARNING  | netpulse.alerts | ALERT [low] large_packet: Large packet detected (4290 bytes) from 52.123.128.14
+2026-07-07 23:19:37 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 52.8ms
+2026-07-07 23:19:40 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 192.168.1.223 opened 433 connections (possible scan/DoS)
+2026-07-07 23:19:40 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 38.3ms
+2026-07-07 23:19:49 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 104.18.32.47 opened 279 connections (possible scan/DoS)
+2026-07-07 23:19:50 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 39.0ms
+2026-07-07 23:19:50 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 41.4ms
+2026-07-07 23:20:08 | WARNING  | netpulse.alerts | ALERT [low] large_packet: Large packet detected (8526 bytes) from 150.171.22.17
+2026-07-07 23:20:08 | INFO     | netpulse.http | 127.0.0.1 "OPTIONS /api/dashboard" 200 0.7ms
+2026-07-07 23:20:08 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 35.3ms
+2026-07-07 23:20:11 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 192.168.1.223 opened 333 connections (possible scan/DoS)
+2026-07-07 23:20:11 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 40.8ms
+2026-07-07 23:20:15 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 192.168.1.1 opened 51 connections (possible scan/DoS)
+2026-07-07 23:20:15 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 50.4ms
+2026-07-07 23:20:28 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 104.18.32.47 opened 164 connections (possible scan/DoS)
+2026-07-07 23:20:28 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 55.8ms
+2026-07-07 23:20:45 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 192.168.1.223 opened 398 connections (possible scan/DoS)
+2026-07-07 23:20:45 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 41.0ms
+2026-07-07 23:20:49 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 41.6ms
+2026-07-07 23:20:58 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 104.18.32.47 opened 161 connections (possible scan/DoS)
+2026-07-07 23:20:58 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 51.8ms
+2026-07-07 23:21:04 | WARNING  | netpulse.alerts | ALERT [low] large_packet: Large packet detected (2878 bytes) from 172.64.144.52
+2026-07-07 23:21:04 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 46.3ms
+2026-07-07 23:21:05 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 172.64.144.52 opened 51 connections (possible scan/DoS)
+2026-07-07 23:21:05 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 51.0ms
+2026-07-07 23:21:12 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 20.209.184.65 opened 51 connections (possible scan/DoS)
+2026-07-07 23:21:12 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 46.8ms
+2026-07-07 23:21:15 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 192.168.1.223 opened 784 connections (possible scan/DoS)
+2026-07-07 23:21:15 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 59.0ms
+2026-07-07 23:21:29 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 104.18.32.47 opened 270 connections (possible scan/DoS)
+2026-07-07 23:21:30 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 43.9ms
+2026-07-07 23:21:43 | WARNING  | netpulse.alerts | ALERT [low] large_packet: Large packet detected (15586 bytes) from 103.132.16.10
+2026-07-07 23:21:43 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 66.1ms
+2026-07-07 23:21:45 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 192.168.1.223 opened 1622 connections (possible scan/DoS)
+2026-07-07 23:21:45 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 49.0ms
+2026-07-07 23:21:47 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 192.168.1.1 opened 51 connections (possible scan/DoS)
+2026-07-07 23:21:47 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 61.9ms
+2026-07-07 23:21:49 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 172.64.144.52 opened 52 connections (possible scan/DoS)
+2026-07-07 23:21:49 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 47.1ms
+2026-07-07 23:21:50 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 52.3ms
+2026-07-07 23:22:08 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 104.18.32.47 opened 126 connections (possible scan/DoS)
+2026-07-07 23:22:09 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 50.5ms
+2026-07-07 23:22:14 | WARNING  | netpulse.alerts | ALERT [low] large_packet: Large packet detected (5702 bytes) from 52.168.112.67
+2026-07-07 23:22:14 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 52.5ms
+2026-07-07 23:22:15 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 192.168.1.223 opened 958 connections (possible scan/DoS)
+2026-07-07 23:22:15 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 55.0ms
+2026-07-07 23:22:18 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 20.209.184.65 opened 335 connections (possible scan/DoS)
+2026-07-07 23:22:18 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 51.2ms
+2026-07-07 23:22:38 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 104.18.32.47 opened 141 connections (possible scan/DoS)
+2026-07-07 23:22:39 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 63.2ms
+2026-07-07 23:22:44 | WARNING  | netpulse.alerts | ALERT [low] large_packet: Large packet detected (2878 bytes) from 104.18.32.47
+2026-07-07 23:22:44 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 56.2ms
+2026-07-07 23:22:45 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 192.168.1.223 opened 472 connections (possible scan/DoS)
+2026-07-07 23:22:45 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 60.9ms
+2026-07-07 23:22:50 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 60.9ms
+2026-07-07 23:23:09 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 104.18.32.47 opened 799 connections (possible scan/DoS)
+2026-07-07 23:23:09 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 58.4ms
+2026-07-07 23:23:15 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 192.168.1.223 opened 1085 connections (possible scan/DoS)
+2026-07-07 23:23:16 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 75.4ms
+2026-07-07 23:23:30 | WARNING  | netpulse.alerts | ALERT [low] large_packet: Large packet detected (2878 bytes) from 104.18.32.47
+2026-07-07 23:23:30 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 63.5ms
+2026-07-07 23:23:39 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 104.18.32.47 opened 857 connections (possible scan/DoS)
+2026-07-07 23:23:40 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 51.3ms
+2026-07-07 23:23:50 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 63.9ms
+2026-07-07 23:23:56 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 192.168.1.223 opened 677 connections (possible scan/DoS)
+2026-07-07 23:23:56 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 61.3ms
+2026-07-07 23:24:09 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 104.18.32.47 opened 534 connections (possible scan/DoS)
+2026-07-07 23:24:10 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 74.5ms
+2026-07-07 23:24:29 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 192.168.1.223 opened 811 connections (possible scan/DoS)
+2026-07-07 23:24:30 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 59.7ms
+2026-07-07 23:24:42 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 104.18.32.47 opened 419 connections (possible scan/DoS)
+2026-07-07 23:24:42 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 77.7ms
+2026-07-07 23:24:50 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 54.2ms
+2026-07-07 23:24:52 | WARNING  | netpulse.alerts | ALERT [low] large_packet: Large packet detected (5702 bytes) from 20.42.73.28
+2026-07-07 23:24:52 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 59.0ms
+2026-07-07 23:24:53 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 20.42.73.28 opened 51 connections (possible scan/DoS)
+2026-07-07 23:24:53 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 72.3ms
+2026-07-07 23:24:59 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 192.168.1.223 opened 795 connections (possible scan/DoS)
+2026-07-07 23:24:59 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 71.8ms
+2026-07-07 23:25:11 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 58.2ms
+2026-07-07 23:25:12 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 73.7ms
+2026-07-07 23:25:12 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 104.18.32.47 opened 98 connections (possible scan/DoS)
+2026-07-07 23:25:12 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 74.8ms
+2026-07-07 23:25:27 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 56.1ms
+2026-07-07 23:25:29 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 142.251.155.119 opened 51 connections (possible scan/DoS)
+2026-07-07 23:25:29 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 72.1ms
+2026-07-07 23:25:29 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 192.168.1.223 opened 385 connections (possible scan/DoS)
+2026-07-07 23:25:29 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 61.1ms
+2026-07-07 23:25:33 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 192.168.1.1 opened 51 connections (possible scan/DoS)
+2026-07-07 23:25:33 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 118.5ms
+2026-07-07 23:25:41 | WARNING  | netpulse.alerts | ALERT [low] large_packet: Large packet detected (5702 bytes) from 216.239.34.157
+2026-07-07 23:25:42 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 177.7ms
+2026-07-07 23:25:42 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 94.4ms
+2026-07-07 23:25:48 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 142.250.143.91 opened 51 connections (possible scan/DoS)
+2026-07-07 23:25:48 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 77.5ms
+2026-07-07 23:25:55 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 172.217.194.119 opened 51 connections (possible scan/DoS)
+2026-07-07 23:25:56 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 85.8ms
+2026-07-07 23:25:57 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 79.3ms
+2026-07-07 23:25:57 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 172.253.134.132 opened 51 connections (possible scan/DoS)
+2026-07-07 23:25:57 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 76.8ms
+2026-07-07 23:25:59 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 192.168.1.223 opened 780 connections (possible scan/DoS)
+2026-07-07 23:26:00 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 89.9ms
+2026-07-07 23:26:05 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 192.168.1.1 opened 87 connections (possible scan/DoS)
+2026-07-07 23:26:06 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 65.6ms
+2026-07-07 23:26:08 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 142.251.155.119 opened 1080 connections (possible scan/DoS)
+2026-07-07 23:26:08 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 73.6ms
+2026-07-07 23:26:12 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 71.0ms
+2026-07-07 23:26:13 | WARNING  | netpulse.alerts | ALERT [low] large_packet: Large packet detected (5702 bytes) from 13.89.179.9
+2026-07-07 23:26:13 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 77.7ms
+2026-07-07 23:26:19 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 142.250.143.91 opened 541 connections (possible scan/DoS)
+2026-07-07 23:26:19 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 78.7ms
+2026-07-07 23:26:27 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 13.107.246.68 opened 51 connections (possible scan/DoS)
+2026-07-07 23:26:27 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 67.8ms
+2026-07-07 23:26:27 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 78.9ms
+2026-07-07 23:26:29 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 104.18.32.47 opened 51 connections (possible scan/DoS)
+2026-07-07 23:26:29 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 92.1ms
+2026-07-07 23:26:29 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 192.168.1.223 opened 1002 connections (possible scan/DoS)
+2026-07-07 23:26:30 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 89.8ms
+2026-07-07 23:26:32 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 104.18.43.204 opened 51 connections (possible scan/DoS)
+2026-07-07 23:26:32 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 82.8ms
+2026-07-07 23:26:36 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 57.150.134.97 opened 51 connections (possible scan/DoS)
+2026-07-07 23:26:36 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 88.1ms
+2026-07-07 23:26:39 | WARNING  | netpulse.alerts | ALERT [medium] icmp_flood: Excessive ICMP traffic detected: 101 packets/min
+2026-07-07 23:26:39 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 142.251.155.119 opened 432 connections (possible scan/DoS)
+2026-07-07 23:26:40 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 99.9ms
+2026-07-07 23:26:40 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 104.3ms
+2026-07-07 23:26:40 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 192.168.1.1 opened 80 connections (possible scan/DoS)
+2026-07-07 23:26:40 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 192.178.174.113 opened 51 connections (possible scan/DoS)
+2026-07-07 23:26:40 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 100.5ms
+2026-07-07 23:26:40 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 92.5ms
+2026-07-07 23:26:42 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 94.4ms
+2026-07-07 23:26:43 | WARNING  | netpulse.alerts | ALERT [low] large_packet: Large packet detected (2878 bytes) from 104.18.32.47
+2026-07-07 23:26:43 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 87.4ms
+2026-07-07 23:26:43 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 172.253.134.132 opened 69 connections (possible scan/DoS)
+2026-07-07 23:26:43 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 90.0ms
+2026-07-07 23:26:43 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 192.178.174.94 opened 51 connections (possible scan/DoS)
+2026-07-07 23:26:43 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 86.4ms
+2026-07-07 23:26:56 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 160.79.104.10 opened 51 connections (possible scan/DoS)
+2026-07-07 23:26:57 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:26:58 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 90.1ms
+2026-07-07 23:26:59 | INFO     | netpulse.websocket | WebSocket client connected. Total clients: 1
+2026-07-07 23:27:00 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 192.168.1.223 opened 1195 connections (possible scan/DoS)
+2026-07-07 23:27:00 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 68.3ms
+2026-07-07 23:27:04 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:27:05 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 104.18.32.47 opened 411 connections (possible scan/DoS)
+2026-07-07 23:27:05 | INFO     | netpulse.websocket | WebSocket client connected. Total clients: 1
+2026-07-07 23:27:10 | WARNING  | netpulse.alerts | ALERT [medium] icmp_flood: Excessive ICMP traffic detected: 117 packets/min
+2026-07-07 23:27:10 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 71.8ms
+2026-07-07 23:27:11 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 192.178.174.113 opened 59 connections (possible scan/DoS)
+2026-07-07 23:27:11 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 73.0ms
+2026-07-07 23:27:11 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 13.107.246.68 opened 67 connections (possible scan/DoS)
+2026-07-07 23:27:11 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 82.5ms
+2026-07-07 23:27:12 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 71.6ms
+2026-07-07 23:27:15 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 192.168.1.1 opened 51 connections (possible scan/DoS)
+2026-07-07 23:27:16 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 91.7ms
+2026-07-07 23:27:25 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 142.251.155.119 opened 51 connections (possible scan/DoS)
+2026-07-07 23:27:25 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 89.7ms
+2026-07-07 23:27:27 | WARNING  | netpulse.alerts | ALERT [low] large_packet: Large packet detected (2878 bytes) from 172.64.155.209
+2026-07-07 23:27:27 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 110.8ms
+2026-07-07 23:27:27 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 172.64.155.209 opened 51 connections (possible scan/DoS)
+2026-07-07 23:27:27 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 87.9ms
+2026-07-07 23:27:28 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 88.0ms
+2026-07-07 23:27:30 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 192.168.1.223 opened 1144 connections (possible scan/DoS)
+2026-07-07 23:27:30 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 110.4ms
+2026-07-07 23:27:40 | WARNING  | netpulse.alerts | ALERT [medium] icmp_flood: Excessive ICMP traffic detected: 104 packets/min
+2026-07-07 23:27:40 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 70.3ms
+2026-07-07 23:27:41 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 192.178.174.113 opened 53 connections (possible scan/DoS)
+2026-07-07 23:27:41 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 96.8ms
+2026-07-07 23:27:43 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 95.7ms
+2026-07-07 23:27:46 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 192.168.1.1 opened 55 connections (possible scan/DoS)
+2026-07-07 23:27:46 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 100.3ms
+2026-07-07 23:27:57 | WARNING  | netpulse.alerts | ALERT [low] large_packet: Large packet detected (2878 bytes) from 172.64.155.209
+2026-07-07 23:27:57 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 116.1ms
+2026-07-07 23:27:57 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 172.64.155.209 opened 1277 connections (possible scan/DoS)
+2026-07-07 23:27:57 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 90.1ms
+2026-07-07 23:27:58 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 105.3ms
+2026-07-07 23:28:00 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 192.168.1.223 opened 1768 connections (possible scan/DoS)
+2026-07-07 23:28:00 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 126.4ms
+2026-07-07 23:28:09 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 142.251.155.119 opened 76 connections (possible scan/DoS)
+2026-07-07 23:28:10 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 100.1ms
+2026-07-07 23:28:13 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 136.8ms
+2026-07-07 23:28:17 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 192.168.1.1 opened 53 connections (possible scan/DoS)
+2026-07-07 23:28:17 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 155.9ms
+2026-07-07 23:28:27 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 104.18.32.47 opened 51 connections (possible scan/DoS)
+2026-07-07 23:28:27 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 117.3ms
+2026-07-07 23:28:28 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 172.64.155.209 opened 2167 connections (possible scan/DoS)
+2026-07-07 23:28:28 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 106.8ms
+2026-07-07 23:28:30 | WARNING  | netpulse.alerts | ALERT [low] large_packet: Large packet detected (4290 bytes) from 172.64.155.209
+2026-07-07 23:28:30 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 192.168.1.223 opened 3187 connections (possible scan/DoS)
+2026-07-07 23:28:30 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 176.3ms
+2026-07-07 23:28:30 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 128.5ms
+2026-07-07 23:28:45 | WARNING  | netpulse.alerts | ALERT [medium] icmp_flood: Excessive ICMP traffic detected: 101 packets/min
+2026-07-07 23:28:45 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 192.178.174.113 opened 51 connections (possible scan/DoS)
+2026-07-07 23:28:45 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 126.4ms
+2026-07-07 23:28:45 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 117.5ms
+2026-07-07 23:28:49 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 192.168.1.1 opened 51 connections (possible scan/DoS)
+2026-07-07 23:28:49 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 93.6ms
+2026-07-07 23:28:50 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 99.4ms
+2026-07-07 23:28:57 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 104.1ms
+2026-07-07 23:29:00 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 192.168.1.223 opened 2472 connections (possible scan/DoS)
+2026-07-07 23:29:00 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 104.18.32.47 opened 184 connections (possible scan/DoS)
+2026-07-07 23:29:02 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:29:03 | INFO     | netpulse.websocket | WebSocket client connected. Total clients: 1
+2026-07-07 23:29:05 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:29:05 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:29:07 | INFO     | netpulse.websocket | WebSocket client connected. Total clients: 1
+2026-07-07 23:29:09 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:29:10 | INFO     | netpulse.websocket | WebSocket client connected. Total clients: 1
+2026-07-07 23:29:12 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:29:13 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 142.4ms
+2026-07-07 23:29:13 | INFO     | netpulse.websocket | WebSocket client connected. Total clients: 1
+2026-07-07 23:29:15 | WARNING  | netpulse.alerts | ALERT [medium] icmp_flood: Excessive ICMP traffic detected: 107 packets/min
+2026-07-07 23:29:15 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 192.178.174.113 opened 53 connections (possible scan/DoS)
+2026-07-07 23:29:15 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 109.8ms
+2026-07-07 23:29:15 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 122.8ms
+2026-07-07 23:29:17 | WARNING  | netpulse.alerts | ALERT [low] large_packet: Large packet detected (4290 bytes) from 52.123.129.14
+2026-07-07 23:29:17 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 179.8ms
+2026-07-07 23:29:21 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 172.64.155.209 opened 903 connections (possible scan/DoS)
+2026-07-07 23:29:21 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 168.1ms
+2026-07-07 23:29:28 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 97.0ms
+2026-07-07 23:29:31 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 192.168.1.223 opened 1082 connections (possible scan/DoS)
+2026-07-07 23:29:31 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 105.8ms
+2026-07-07 23:29:43 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 97.4ms
+2026-07-07 23:29:45 | WARNING  | netpulse.alerts | ALERT [medium] icmp_flood: Excessive ICMP traffic detected: 113 packets/min
+2026-07-07 23:29:45 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 192.178.174.113 opened 57 connections (possible scan/DoS)
+2026-07-07 23:29:45 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 100.0ms
+2026-07-07 23:29:45 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 96.9ms
+2026-07-07 23:29:49 | WARNING  | netpulse.alerts | ALERT [low] large_packet: Large packet detected (5702 bytes) from 172.64.155.209
+2026-07-07 23:29:49 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 121.2ms
+2026-07-07 23:29:51 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 172.64.155.209 opened 490 connections (possible scan/DoS)
+2026-07-07 23:29:51 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 100.2ms
+2026-07-07 23:29:58 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 102.9ms
+2026-07-07 23:30:01 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 192.168.1.223 opened 846 connections (possible scan/DoS)
+2026-07-07 23:30:02 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 119.4ms
+2026-07-07 23:30:13 | INFO     | netpulse.http | 127.0.0.1 "OPTIONS /api/dashboard" 200 1.3ms
+2026-07-07 23:30:13 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 95.5ms
+2026-07-07 23:30:16 | WARNING  | netpulse.alerts | ALERT [medium] icmp_flood: Excessive ICMP traffic detected: 118 packets/min
+2026-07-07 23:30:16 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 192.178.174.113 opened 59 connections (possible scan/DoS)
+2026-07-07 23:30:16 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 125.8ms
+2026-07-07 23:30:16 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 108.6ms
+2026-07-07 23:30:23 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 104.18.32.47 opened 51 connections (possible scan/DoS)
+2026-07-07 23:30:28 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 172.64.155.209 opened 465 connections (possible scan/DoS)
+2026-07-07 23:30:32 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 192.168.1.223 opened 779 connections (possible scan/DoS)
+2026-07-07 23:30:46 | WARNING  | netpulse.alerts | ALERT [medium] icmp_flood: Excessive ICMP traffic detected: 118 packets/min
+2026-07-07 23:30:46 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 192.178.174.113 opened 59 connections (possible scan/DoS)
+2026-07-07 23:31:01 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 172.64.155.209 opened 238 connections (possible scan/DoS)
+2026-07-07 23:31:02 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 192.168.1.223 opened 487 connections (possible scan/DoS)
+2026-07-07 23:31:16 | WARNING  | netpulse.alerts | ALERT [medium] icmp_flood: Excessive ICMP traffic detected: 118 packets/min
+2026-07-07 23:31:17 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 192.178.174.113 opened 59 connections (possible scan/DoS)
+2026-07-07 23:31:25 | WARNING  | netpulse.alerts | ALERT [low] large_packet: Large packet detected (2878 bytes) from 172.64.155.209
+2026-07-07 23:31:31 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 172.64.155.209 opened 275 connections (possible scan/DoS)
+2026-07-07 23:31:32 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 192.168.1.223 opened 533 connections (possible scan/DoS)
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:44 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:31:46 | WARNING  | netpulse.alerts | ALERT [medium] icmp_flood: Excessive ICMP traffic detected: 109 packets/min
+2026-07-07 23:31:48 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 192.178.174.113 opened 54 connections (possible scan/DoS)
+2026-07-07 23:31:56 | WARNING  | netpulse.alerts | ALERT [low] large_packet: Large packet detected (4290 bytes) from 172.64.155.209
+2026-07-07 23:32:02 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 192.168.1.223 opened 1093 connections (possible scan/DoS)
+2026-07-07 23:32:12 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 172.64.155.209 opened 705 connections (possible scan/DoS)
+2026-07-07 23:32:15 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 172.64.144.52 opened 51 connections (possible scan/DoS)
+2026-07-07 23:32:16 | WARNING  | netpulse.alerts | ALERT [medium] icmp_flood: Excessive ICMP traffic detected: 109 packets/min
+2026-07-07 23:32:18 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 192.178.174.113 opened 54 connections (possible scan/DoS)
+2026-07-07 23:32:28 | WARNING  | netpulse.alerts | ALERT [low] large_packet: Large packet detected (2878 bytes) from 172.64.155.209
+2026-07-07 23:32:33 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 192.168.1.223 opened 1555 connections (possible scan/DoS)
+2026-07-07 23:32:43 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 172.64.155.209 opened 950 connections (possible scan/DoS)
+2026-07-07 23:32:46 | WARNING  | netpulse.alerts | ALERT [medium] icmp_flood: Excessive ICMP traffic detected: 110 packets/min
+2026-07-07 23:32:48 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 192.178.174.113 opened 56 connections (possible scan/DoS)
+2026-07-07 23:32:59 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 172.64.144.52 opened 71 connections (possible scan/DoS)
+2026-07-07 23:33:03 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 192.168.1.223 opened 1102 connections (possible scan/DoS)
+2026-07-07 23:33:16 | WARNING  | netpulse.alerts | ALERT [medium] icmp_flood: Excessive ICMP traffic detected: 113 packets/min
+2026-07-07 23:33:19 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 192.178.174.113 opened 56 connections (possible scan/DoS)
+2026-07-07 23:33:22 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 172.64.155.209 opened 413 connections (possible scan/DoS)
+2026-07-07 23:33:34 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 192.168.1.223 opened 440 connections (possible scan/DoS)
+2026-07-07 23:33:41 | WARNING  | netpulse.alerts | ALERT [low] large_packet: Large packet detected (2878 bytes) from 172.64.155.209
+2026-07-07 23:33:46 | WARNING  | netpulse.alerts | ALERT [medium] icmp_flood: Excessive ICMP traffic detected: 117 packets/min
+2026-07-07 23:33:49 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 192.178.174.113 opened 59 connections (possible scan/DoS)
+2026-07-07 23:33:53 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 172.64.155.209 opened 532 connections (possible scan/DoS)
+2026-07-07 23:34:04 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 192.168.1.223 opened 806 connections (possible scan/DoS)
+2026-07-07 23:34:17 | WARNING  | netpulse.alerts | ALERT [medium] icmp_flood: Excessive ICMP traffic detected: 118 packets/min
+2026-07-07 23:34:20 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 192.178.174.113 opened 60 connections (possible scan/DoS)
+2026-07-07 23:34:28 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 172.64.155.209 opened 553 connections (possible scan/DoS)
+2026-07-07 23:34:35 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 192.168.1.223 opened 762 connections (possible scan/DoS)
+2026-07-07 23:34:41 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 172.64.144.52 opened 51 connections (possible scan/DoS)
+2026-07-07 23:34:44 | WARNING  | netpulse.alerts | ALERT [low] large_packet: Large packet detected (2878 bytes) from 172.64.155.209
+2026-07-07 23:34:47 | WARNING  | netpulse.alerts | ALERT [medium] icmp_flood: Excessive ICMP traffic detected: 112 packets/min
+2026-07-07 23:34:50 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 192.178.174.113 opened 60 connections (possible scan/DoS)
+2026-07-07 23:34:58 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 172.64.155.209 opened 489 connections (possible scan/DoS)
+2026-07-07 23:35:05 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 192.168.1.223 opened 1033 connections (possible scan/DoS)
+2026-07-07 23:35:18 | WARNING  | netpulse.alerts | ALERT [medium] icmp_flood: Excessive ICMP traffic detected: 118 packets/min
+2026-07-07 23:35:21 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 192.178.174.113 opened 60 connections (possible scan/DoS)
+2026-07-07 23:35:29 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 172.64.155.209 opened 647 connections (possible scan/DoS)
+2026-07-07 23:35:35 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 192.168.1.223 opened 1157 connections (possible scan/DoS)
+2026-07-07 23:35:38 | WARNING  | netpulse.alerts | ALERT [low] large_packet: Large packet detected (7114 bytes) from 103.132.16.11
+2026-07-07 23:35:40 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 150.171.74.16 opened 51 connections (possible scan/DoS)
+2026-07-07 23:35:46 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 192.168.1.1 opened 51 connections (possible scan/DoS)
+2026-07-07 23:35:48 | WARNING  | netpulse.alerts | ALERT [medium] icmp_flood: Excessive ICMP traffic detected: 118 packets/min
+2026-07-07 23:35:51 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 192.178.174.113 opened 59 connections (possible scan/DoS)
+2026-07-07 23:35:56 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 103.132.16.11 opened 51 connections (possible scan/DoS)
+2026-07-07 23:35:56 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 103.132.16.18 opened 51 connections (possible scan/DoS)
+2026-07-07 23:36:00 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 172.64.155.209 opened 236 connections (possible scan/DoS)
+2026-07-07 23:36:05 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 185.199.108.133 opened 51 connections (possible scan/DoS)
+2026-07-07 23:36:05 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 192.168.1.223 opened 922 connections (possible scan/DoS)
+2026-07-07 23:36:08 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 52.182.143.208 opened 51 connections (possible scan/DoS)
+2026-07-07 23:36:08 | WARNING  | netpulse.alerts | ALERT [low] large_packet: Large packet detected (2878 bytes) from 185.199.108.133
+2026-07-07 23:36:12 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 150.171.74.16 opened 241 connections (possible scan/DoS)
+2026-07-07 23:36:27 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 192.168.1.1 opened 65 connections (possible scan/DoS)
+2026-07-07 23:36:34 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 103.132.16.11 opened 145 connections (possible scan/DoS)
+2026-07-07 23:36:35 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 103.132.16.18 opened 234 connections (possible scan/DoS)
+2026-07-07 23:36:35 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 192.168.1.223 opened 1781 connections (possible scan/DoS)
+2026-07-07 23:36:37 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 172.64.155.209 opened 67 connections (possible scan/DoS)
+2026-07-07 23:36:37 | WARNING  | netpulse.alerts | ALERT [medium] icmp_flood: Excessive ICMP traffic detected: 101 packets/min
+2026-07-07 23:36:37 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 192.178.174.113 opened 51 connections (possible scan/DoS)
+2026-07-07 23:36:42 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 142.250.67.206 opened 51 connections (possible scan/DoS)
+2026-07-07 23:36:45 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 150.171.74.16 opened 200 connections (possible scan/DoS)
+2026-07-07 23:36:59 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 192.168.1.1 opened 64 connections (possible scan/DoS)
+2026-07-07 23:37:04 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 185.199.108.133 opened 1175 connections (possible scan/DoS)
+2026-07-07 23:37:06 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 192.168.1.223 opened 1364 connections (possible scan/DoS)
+2026-07-07 23:37:08 | WARNING  | netpulse.alerts | ALERT [medium] icmp_flood: Excessive ICMP traffic detected: 110 packets/min
+2026-07-07 23:37:08 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 192.178.174.113 opened 56 connections (possible scan/DoS)
+2026-07-07 23:37:09 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 103.132.16.18 opened 128 connections (possible scan/DoS)
+2026-07-07 23:37:13 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 151.101.65.229 opened 51 connections (possible scan/DoS)
+2026-07-07 23:37:14 | INFO     | netpulse.http | 127.0.0.1 "OPTIONS /api/dashboard" 200 0.4ms
+2026-07-07 23:37:14 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 401 5.9ms
+2026-07-07 23:37:14 | INFO     | netpulse.websocket | WebSocket client connected. Total clients: 1
+2026-07-07 23:37:14 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:37:14 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 142.250.134.94 opened 51 connections (possible scan/DoS)
+2026-07-07 23:37:16 | WARNING  | netpulse.alerts | ALERT [low] large_packet: Large packet detected (7104 bytes) from 172.192.176.118
+2026-07-07 23:37:30 | INFO     | netpulse.http | 127.0.0.1 "OPTIONS /api/auth/login" 200 0.7ms
+2026-07-07 23:37:30 | INFO     | netpulse.http | 127.0.0.1 "POST /api/auth/login" 200 601.0ms
+2026-07-07 23:37:30 | INFO     | netpulse.http | 127.0.0.1 "OPTIONS /api/dashboard" 200 0.6ms
+2026-07-07 23:37:30 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 119.3ms
+2026-07-07 23:37:31 | INFO     | netpulse.websocket | WebSocket client connected. Total clients: 1
+2026-07-07 23:37:32 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 192.168.1.1 opened 64 connections (possible scan/DoS)
+2026-07-07 23:37:32 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 116.5ms
+2026-07-07 23:37:36 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 192.168.1.223 opened 619 connections (possible scan/DoS)
+2026-07-07 23:37:36 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 108.9ms
+2026-07-07 23:37:38 | WARNING  | netpulse.alerts | ALERT [medium] icmp_flood: Excessive ICMP traffic detected: 119 packets/min
+2026-07-07 23:37:38 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 112.0ms
+2026-07-07 23:37:38 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 192.178.174.113 opened 60 connections (possible scan/DoS)
+2026-07-07 23:37:38 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 101.7ms
+2026-07-07 23:37:39 | INFO     | netpulse.http | 127.0.0.1 "OPTIONS /api/packets/search" 200 0.5ms
+2026-07-07 23:37:39 | INFO     | netpulse.http | 127.0.0.1 "GET /api/packets/search" 200 28.1ms
+2026-07-07 23:37:39 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:37:39 | INFO     | netpulse.websocket | WebSocket client connected. Total clients: 1
+2026-07-07 23:37:43 | INFO     | netpulse.http | 127.0.0.1 "OPTIONS /api/analytics" 200 0.6ms
+2026-07-07 23:37:43 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:37:43 | INFO     | netpulse.http | 127.0.0.1 "GET /api/analytics" 200 29.6ms
+2026-07-07 23:37:44 | INFO     | netpulse.websocket | WebSocket client connected. Total clients: 1
+2026-07-07 23:37:46 | INFO     | netpulse.http | 127.0.0.1 "OPTIONS /api/alerts" 200 0.5ms
+2026-07-07 23:37:46 | INFO     | netpulse.http | 127.0.0.1 "GET /api/alerts" 200 20.2ms
+2026-07-07 23:37:47 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:37:47 | INFO     | netpulse.websocket | WebSocket client connected. Total clients: 1
+2026-07-07 23:37:49 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 142.250.134.94 opened 104 connections (possible scan/DoS)
+2026-07-07 23:37:49 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:37:49 | INFO     | netpulse.websocket | WebSocket client connected. Total clients: 1
+2026-07-07 23:37:52 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:37:53 | INFO     | netpulse.websocket | WebSocket client connected. Total clients: 1
+2026-07-07 23:37:56 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:37:56 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:37:57 | INFO     | netpulse.websocket | WebSocket client connected. Total clients: 1
+2026-07-07 23:37:57 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 107.7ms
+2026-07-07 23:38:07 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 192.168.1.223 opened 483 connections (possible scan/DoS)
+2026-07-07 23:38:07 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 112.3ms
+2026-07-07 23:38:08 | WARNING  | netpulse.alerts | ALERT [medium] icmp_flood: Excessive ICMP traffic detected: 122 packets/min
+2026-07-07 23:38:08 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 114.0ms
+2026-07-07 23:38:09 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 192.178.174.113 opened 60 connections (possible scan/DoS)
+2026-07-07 23:38:09 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 111.2ms
+2026-07-07 23:38:12 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 104.3ms
+2026-07-07 23:38:28 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 101.6ms
+2026-07-07 23:38:31 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 172.64.155.209 opened 51 connections (possible scan/DoS)
+2026-07-07 23:38:31 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 173.3ms
+2026-07-07 23:38:33 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 172.64.144.52 opened 51 connections (possible scan/DoS)
+2026-07-07 23:38:33 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 138.1ms
+2026-07-07 23:38:36 | WARNING  | netpulse.alerts | ALERT [low] large_packet: Large packet detected (2878 bytes) from 13.89.179.9
+2026-07-07 23:38:36 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 128.7ms
+2026-07-07 23:38:37 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 192.168.1.223 opened 685 connections (possible scan/DoS)
+2026-07-07 23:38:37 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 128.4ms
+2026-07-07 23:38:38 | WARNING  | netpulse.alerts | ALERT [medium] icmp_flood: Excessive ICMP traffic detected: 116 packets/min
+2026-07-07 23:38:38 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 139.7ms
+2026-07-07 23:38:39 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 192.178.174.113 opened 58 connections (possible scan/DoS)
+2026-07-07 23:38:39 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 119.0ms
+2026-07-07 23:38:43 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 99.3ms
+2026-07-07 23:38:58 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 101.4ms
+2026-07-07 23:39:01 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 172.64.155.209 opened 477 connections (possible scan/DoS)
+2026-07-07 23:39:01 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 117.1ms
+2026-07-07 23:39:07 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 192.168.1.223 opened 987 connections (possible scan/DoS)
+2026-07-07 23:39:08 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 120.2ms
+2026-07-07 23:39:09 | WARNING  | netpulse.alerts | ALERT [medium] icmp_flood: Excessive ICMP traffic detected: 118 packets/min
+2026-07-07 23:39:09 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 117.2ms
+2026-07-07 23:39:11 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 192.178.174.113 opened 59 connections (possible scan/DoS)
+2026-07-07 23:39:11 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 124.4ms
+2026-07-07 23:39:13 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 103.9ms
+2026-07-07 23:39:28 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 137.1ms
+2026-07-07 23:39:37 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 192.168.1.223 opened 666 connections (possible scan/DoS)
+2026-07-07 23:39:38 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 109.8ms
+2026-07-07 23:39:39 | WARNING  | netpulse.alerts | ALERT [medium] icmp_flood: Excessive ICMP traffic detected: 113 packets/min
+2026-07-07 23:39:39 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 172.64.155.209 opened 385 connections (possible scan/DoS)
+2026-07-07 23:39:39 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 124.9ms
+2026-07-07 23:39:39 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 113.0ms
+2026-07-07 23:39:42 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 192.178.174.113 opened 54 connections (possible scan/DoS)
+2026-07-07 23:39:42 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 109.7ms
+2026-07-07 23:39:43 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 102.8ms
+2026-07-07 23:39:57 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 102.4ms
+2026-07-07 23:40:07 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 192.168.1.223 opened 435 connections (possible scan/DoS)
+2026-07-07 23:40:08 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 97.0ms
+2026-07-07 23:40:09 | WARNING  | netpulse.alerts | ALERT [medium] icmp_flood: Excessive ICMP traffic detected: 102 packets/min
+2026-07-07 23:40:10 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 101.9ms
+2026-07-07 23:40:11 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 172.64.155.209 opened 110 connections (possible scan/DoS)
+2026-07-07 23:40:11 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 106.2ms
+2026-07-07 23:40:13 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 101.9ms
+2026-07-07 23:40:17 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 192.178.174.113 opened 51 connections (possible scan/DoS)
+2026-07-07 23:40:17 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 99.3ms
+2026-07-07 23:40:26 | WARNING  | netpulse.alerts | ALERT [low] large_packet: Large packet detected (2878 bytes) from 172.64.155.209
+2026-07-07 23:40:26 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 121.5ms
+2026-07-07 23:40:28 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 116.9ms
+2026-07-07 23:40:37 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 192.168.1.223 opened 579 connections (possible scan/DoS)
+2026-07-07 23:40:38 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 121.5ms
+2026-07-07 23:40:40 | WARNING  | netpulse.alerts | ALERT [medium] icmp_flood: Excessive ICMP traffic detected: 109 packets/min
+2026-07-07 23:40:40 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 98.5ms
+2026-07-07 23:40:43 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 100.4ms
+2026-07-07 23:40:44 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 172.64.155.209 opened 316 connections (possible scan/DoS)
+2026-07-07 23:40:44 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 126.6ms
+2026-07-07 23:40:47 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 192.178.174.113 opened 55 connections (possible scan/DoS)
+2026-07-07 23:40:47 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 105.9ms
+2026-07-07 23:40:57 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 98.5ms
+2026-07-07 23:41:08 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 192.168.1.223 opened 618 connections (possible scan/DoS)
+2026-07-07 23:41:08 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:41:08 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:41:08 | INFO     | netpulse.http | 127.0.0.1 "GET /api/packets/search" 200 28.8ms
+2026-07-07 23:41:08 | INFO     | netpulse.websocket | WebSocket client connected. Total clients: 1
+2026-07-07 23:41:10 | WARNING  | netpulse.alerts | ALERT [medium] icmp_flood: Excessive ICMP traffic detected: 118 packets/min
+2026-07-07 23:41:18 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 192.178.174.113 opened 59 connections (possible scan/DoS)
+2026-07-07 23:41:18 | INFO     | netpulse.http | 127.0.0.1 "GET /api/analytics" 200 14.5ms
+2026-07-07 23:41:18 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:41:18 | INFO     | netpulse.websocket | WebSocket client connected. Total clients: 1
+2026-07-07 23:41:23 | INFO     | netpulse.http | 127.0.0.1 "GET /api/alerts" 200 19.5ms
+2026-07-07 23:41:23 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:41:23 | INFO     | netpulse.websocket | WebSocket client connected. Total clients: 1
+2026-07-07 23:41:27 | WARNING  | netpulse.alerts | ALERT [low] large_packet: Large packet detected (2878 bytes) from 13.107.213.68
+2026-07-07 23:41:27 | INFO     | netpulse.http | 127.0.0.1 "GET /api/alerts" 200 35.0ms
+2026-07-07 23:41:29 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:41:29 | INFO     | netpulse.websocket | WebSocket client connected. Total clients: 1
+2026-07-07 23:41:33 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:41:33 | INFO     | netpulse.websocket | WebSocket client connected. Total clients: 1
+2026-07-07 23:41:34 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 172.64.155.209 opened 142 connections (possible scan/DoS)
+2026-07-07 23:41:34 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:41:34 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:41:35 | INFO     | netpulse.websocket | WebSocket client connected. Total clients: 1
+2026-07-07 23:41:35 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 75.0ms
+2026-07-07 23:41:38 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 192.168.1.223 opened 414 connections (possible scan/DoS)
+2026-07-07 23:41:38 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 88.1ms
+2026-07-07 23:41:40 | WARNING  | netpulse.alerts | ALERT [medium] icmp_flood: Excessive ICMP traffic detected: 119 packets/min
+2026-07-07 23:41:40 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 82.5ms
+2026-07-07 23:41:46 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 192.168.1.1 opened 51 connections (possible scan/DoS)
+2026-07-07 23:41:46 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 85.5ms
+2026-07-07 23:41:48 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 192.178.174.113 opened 61 connections (possible scan/DoS)
+2026-07-07 23:41:48 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 68.3ms
+2026-07-07 23:41:50 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 69.8ms
+2026-07-07 23:42:05 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 172.64.155.209 opened 53 connections (possible scan/DoS)
+2026-07-07 23:42:05 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 76.2ms
+2026-07-07 23:42:05 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 75.9ms
+2026-07-07 23:42:08 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 192.168.1.223 opened 312 connections (possible scan/DoS)
+2026-07-07 23:42:09 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 74.0ms
+2026-07-07 23:42:11 | WARNING  | netpulse.alerts | ALERT [medium] icmp_flood: Excessive ICMP traffic detected: 119 packets/min
+2026-07-07 23:42:11 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 72.2ms
+2026-07-07 23:42:12 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 13.107.213.68 opened 51 connections (possible scan/DoS)
+2026-07-07 23:42:12 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 72.8ms
+2026-07-07 23:42:19 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 192.178.174.113 opened 60 connections (possible scan/DoS)
+2026-07-07 23:42:19 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 67.1ms
+2026-07-07 23:42:21 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 67.3ms
+2026-07-07 23:42:35 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 68.1ms
+2026-07-07 23:42:36 | WARNING  | netpulse.alerts | ALERT [low] large_packet: Large packet detected (2878 bytes) from 52.168.117.174
+2026-07-07 23:42:37 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 72.0ms
+2026-07-07 23:42:38 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 192.168.1.223 opened 247 connections (possible scan/DoS)
+2026-07-07 23:42:39 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 81.3ms
+2026-07-07 23:42:39 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 172.64.155.209 opened 59 connections (possible scan/DoS)
+2026-07-07 23:42:39 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 69.1ms
+2026-07-07 23:42:41 | WARNING  | netpulse.alerts | ALERT [medium] icmp_flood: Excessive ICMP traffic detected: 119 packets/min
+2026-07-07 23:42:41 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 71.3ms
+2026-07-07 23:42:49 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 192.178.174.113 opened 60 connections (possible scan/DoS)
+2026-07-07 23:42:49 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 65.8ms
+2026-07-07 23:42:50 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 61.8ms
+2026-07-07 23:43:05 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 68.5ms
+2026-07-07 23:43:09 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 192.168.1.223 opened 213 connections (possible scan/DoS)
+2026-07-07 23:43:09 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 69.1ms
+2026-07-07 23:43:11 | WARNING  | netpulse.alerts | ALERT [medium] icmp_flood: Excessive ICMP traffic detected: 118 packets/min
+2026-07-07 23:43:11 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 68.8ms
+2026-07-07 23:43:17 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 172.64.155.209 opened 51 connections (possible scan/DoS)
+2026-07-07 23:43:17 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 84.0ms
+2026-07-07 23:43:19 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 192.178.174.113 opened 55 connections (possible scan/DoS)
+2026-07-07 23:43:19 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 75.3ms
+2026-07-07 23:43:20 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 77.0ms
+2026-07-07 23:43:35 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 63.5ms
+2026-07-07 23:43:39 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 192.168.1.223 opened 191 connections (possible scan/DoS)
+2026-07-07 23:43:39 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 61.9ms
+2026-07-07 23:43:41 | WARNING  | netpulse.alerts | ALERT [medium] icmp_flood: Excessive ICMP traffic detected: 111 packets/min
+2026-07-07 23:43:41 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 65.5ms
+2026-07-07 23:43:50 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 192.178.174.113 opened 55 connections (possible scan/DoS)
+2026-07-07 23:43:50 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 60.2ms
+2026-07-07 23:43:50 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 61.3ms
+2026-07-07 23:44:05 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 55.7ms
+2026-07-07 23:44:10 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 192.168.1.223 opened 174 connections (possible scan/DoS)
+2026-07-07 23:44:10 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 109.7ms
+2026-07-07 23:44:12 | WARNING  | netpulse.alerts | ALERT [medium] icmp_flood: Excessive ICMP traffic detected: 111 packets/min
+2026-07-07 23:44:12 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 57.7ms
+2026-07-07 23:44:20 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 55.7ms
+2026-07-07 23:44:20 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 192.178.174.113 opened 60 connections (possible scan/DoS)
+2026-07-07 23:44:20 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 58.6ms
+2026-07-07 23:44:24 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 192.168.1.1 opened 51 connections (possible scan/DoS)
+2026-07-07 23:44:24 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 66.0ms
+2026-07-07 23:44:24 | WARNING  | netpulse.alerts | ALERT [low] large_packet: Large packet detected (7114 bytes) from 150.171.28.11
+2026-07-07 23:44:24 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 70.3ms
+2026-07-07 23:44:27 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 23.212.0.17 opened 51 connections (possible scan/DoS)
+2026-07-07 23:44:27 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 67.7ms
+2026-07-07 23:44:29 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 103.132.16.25 opened 51 connections (possible scan/DoS)
+2026-07-07 23:44:29 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 68.9ms
+2026-07-07 23:44:31 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 23.212.0.11 opened 51 connections (possible scan/DoS)
+2026-07-07 23:44:32 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 87.6ms
+2026-07-07 23:44:32 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 23.53.243.72 opened 51 connections (possible scan/DoS)
+2026-07-07 23:44:32 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 73.2ms
+2026-07-07 23:44:35 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 77.7ms
+2026-07-07 23:44:37 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 150.171.27.10 opened 51 connections (possible scan/DoS)
+2026-07-07 23:44:37 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 86.5ms
+2026-07-07 23:44:40 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 192.168.1.223 opened 836 connections (possible scan/DoS)
+2026-07-07 23:44:40 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 87.2ms
+2026-07-07 23:44:46 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 142.250.134.93 opened 51 connections (possible scan/DoS)
+2026-07-07 23:44:47 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 82.3ms
+2026-07-07 23:44:50 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 87.3ms
+2026-07-07 23:44:50 | WARNING  | netpulse.alerts | ALERT [medium] dns_flood: Too many DNS requests: 201 requests/min
+2026-07-07 23:44:50 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 100.4ms
+2026-07-07 23:44:54 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 192.168.1.1 opened 134 connections (possible scan/DoS)
+2026-07-07 23:44:54 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 98.2ms
+2026-07-07 23:44:55 | WARNING  | netpulse.alerts | ALERT [medium] icmp_flood: Excessive ICMP traffic detected: 101 packets/min
+2026-07-07 23:44:56 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 192.178.174.113 opened 51 connections (possible scan/DoS)
+2026-07-07 23:44:56 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 93.8ms
+2026-07-07 23:44:56 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 86.7ms
+2026-07-07 23:45:02 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 23.212.0.11 opened 343 connections (possible scan/DoS)
+2026-07-07 23:45:02 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 75.0ms
+2026-07-07 23:45:06 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 73.3ms
+2026-07-07 23:45:11 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 192.168.1.223 opened 1339 connections (possible scan/DoS)
+2026-07-07 23:45:11 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 76.3ms
+2026-07-07 23:45:13 | WARNING  | netpulse.alerts | ALERT [low] large_packet: Large packet detected (5702 bytes) from 142.250.67.206
+2026-07-07 23:45:13 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 170.8ms
+2026-07-07 23:45:14 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 192.178.211.84 opened 51 connections (possible scan/DoS)
+2026-07-07 23:45:14 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 120.3ms
+2026-07-07 23:45:16 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 142.251.153.119 opened 51 connections (possible scan/DoS)
+2026-07-07 23:45:16 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 101.5ms
+2026-07-07 23:45:16 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 23.53.243.72 opened 631 connections (possible scan/DoS)
+2026-07-07 23:45:16 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 112.1ms
+2026-07-07 23:45:20 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 150.171.27.10 opened 116 connections (possible scan/DoS)
+2026-07-07 23:45:20 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 103.1ms
+2026-07-07 23:45:20 | WARNING  | netpulse.alerts | ALERT [medium] dns_flood: Too many DNS requests: 326 requests/min
+2026-07-07 23:45:20 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 105.6ms
+2026-07-07 23:45:21 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 110.3ms
+2026-07-07 23:45:21 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 104.18.32.47 opened 51 connections (possible scan/DoS)
+2026-07-07 23:45:21 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 115.4ms
+2026-07-07 23:45:29 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 192.168.1.1 opened 149 connections (possible scan/DoS)
+2026-07-07 23:45:29 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 93.6ms
+2026-07-07 23:45:36 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 105.0ms
+2026-07-07 23:45:37 | WARNING  | netpulse.alerts | ALERT [medium] icmp_flood: Excessive ICMP traffic detected: 101 packets/min
+2026-07-07 23:45:37 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 192.178.174.113 opened 51 connections (possible scan/DoS)
+2026-07-07 23:45:38 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 107.2ms
+2026-07-07 23:45:38 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 113.1ms
+2026-07-07 23:45:39 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 23.212.0.11 opened 144 connections (possible scan/DoS)
+2026-07-07 23:45:39 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 109.3ms
+2026-07-07 23:45:41 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 192.168.1.223 opened 1896 connections (possible scan/DoS)
+2026-07-07 23:45:41 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 113.9ms
+2026-07-07 23:45:51 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 101.3ms
+2026-07-07 23:45:53 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 104.18.32.47 opened 816 connections (possible scan/DoS)
+2026-07-07 23:45:53 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 97.3ms
+2026-07-07 23:46:06 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 192.168.1.1 opened 79 connections (possible scan/DoS)
+2026-07-07 23:46:06 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 93.7ms
+2026-07-07 23:46:07 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 142.251.153.119 opened 143 connections (possible scan/DoS)
+2026-07-07 23:46:07 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 91.9ms
+2026-07-07 23:46:08 | WARNING  | netpulse.alerts | ALERT [medium] icmp_flood: Excessive ICMP traffic detected: 118 packets/min
+2026-07-07 23:46:08 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 101.6ms
+2026-07-07 23:46:08 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 192.178.174.113 opened 60 connections (possible scan/DoS)
+2026-07-07 23:46:08 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 95.8ms
+2026-07-07 23:46:10 | WARNING  | netpulse.alerts | ALERT [low] large_packet: Large packet detected (2878 bytes) from 104.18.32.47
+2026-07-07 23:46:10 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 114.5ms
+2026-07-07 23:46:10 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 23.212.0.11 opened 65 connections (possible scan/DoS)
+2026-07-07 23:46:11 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 127.4ms
+2026-07-07 23:46:11 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 192.168.1.223 opened 1699 connections (possible scan/DoS)
+2026-07-07 23:46:11 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 104.2ms
+2026-07-07 23:46:14 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 142.251.222.110 opened 51 connections (possible scan/DoS)
+2026-07-07 23:46:14 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 121.3ms
+2026-07-07 23:46:17 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 142.250.67.206 opened 51 connections (possible scan/DoS)
+2026-07-07 23:46:17 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 118.7ms
+2026-07-07 23:46:26 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 104.18.32.47 opened 958 connections (possible scan/DoS)
+2026-07-07 23:46:26 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 121.2ms
+2026-07-07 23:46:36 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 192.168.1.1 opened 468 connections (possible scan/DoS)
+2026-07-07 23:46:36 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 129.0ms
+2026-07-07 23:46:37 | WARNING  | netpulse.alerts | ALERT [medium] icmp_flood: Excessive ICMP traffic detected: 134 packets/min
+2026-07-07 23:46:38 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 127.6ms
+2026-07-07 23:46:38 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 192.178.174.113 opened 69 connections (possible scan/DoS)
+2026-07-07 23:46:39 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 125.0ms
+2026-07-07 23:46:41 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 192.168.1.223 opened 1597 connections (possible scan/DoS)
+2026-07-07 23:46:41 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 114.7ms
+2026-07-07 23:46:45 | WARNING  | netpulse.alerts | ALERT [low] large_packet: Large packet detected (2878 bytes) from 34.104.35.123
+2026-07-07 23:46:45 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 122.5ms
+2026-07-07 23:46:45 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 144.8ms
+2026-07-07 23:46:47 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 142.251.222.110 opened 51 connections (possible scan/DoS)
+2026-07-07 23:46:47 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 123.9ms
+2026-07-07 23:46:50 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 130.4ms
+2026-07-07 23:46:55 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 23.212.0.17 opened 51 connections (possible scan/DoS)
+2026-07-07 23:46:56 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 119.7ms
+2026-07-07 23:46:59 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 104.18.32.47 opened 426 connections (possible scan/DoS)
+2026-07-07 23:46:59 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 120.2ms
+2026-07-07 23:47:06 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 121.5ms
+2026-07-07 23:47:08 | WARNING  | netpulse.alerts | ALERT [medium] icmp_flood: Excessive ICMP traffic detected: 119 packets/min
+2026-07-07 23:47:08 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 123.4ms
+2026-07-07 23:47:10 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 192.178.174.113 opened 59 connections (possible scan/DoS)
+2026-07-07 23:47:10 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 152.2ms
+2026-07-07 23:47:11 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 192.168.1.1 opened 923 connections (possible scan/DoS)
+2026-07-07 23:47:11 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 142.4ms
+2026-07-07 23:47:11 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 192.168.1.223 opened 1877 connections (possible scan/DoS)
+2026-07-07 23:47:11 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 143.5ms
+2026-07-07 23:47:15 | WARNING  | netpulse.alerts | ALERT [low] large_packet: Large packet detected (14174 bytes) from 104.18.32.47
+2026-07-07 23:47:15 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 139.8ms
+2026-07-07 23:47:20 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 149.4ms
+2026-07-07 23:47:26 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 23.212.0.17 opened 98 connections (possible scan/DoS)
+2026-07-07 23:47:26 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 161.7ms
+2026-07-07 23:47:28 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 172.64.144.52 opened 51 connections (possible scan/DoS)
+2026-07-07 23:47:28 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 158.1ms
+2026-07-07 23:47:29 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 104.18.32.47 opened 493 connections (possible scan/DoS)
+2026-07-07 23:47:29 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 157.0ms
+2026-07-07 23:47:36 | INFO     | netpulse.http | 127.0.0.1 "OPTIONS /api/dashboard" 200 0.4ms
+2026-07-07 23:47:36 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 161.8ms
+2026-07-07 23:47:38 | WARNING  | netpulse.alerts | ALERT [medium] icmp_flood: Excessive ICMP traffic detected: 118 packets/min
+2026-07-07 23:47:38 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 143.7ms
+2026-07-07 23:47:40 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 192.178.174.113 opened 61 connections (possible scan/DoS)
+2026-07-07 23:47:40 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 139.1ms
+2026-07-07 23:47:41 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 192.168.1.223 opened 1614 connections (possible scan/DoS)
+2026-07-07 23:47:41 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 141.3ms
+2026-07-07 23:47:42 | WARNING  | netpulse.alerts | ALERT [critical] too_many_connections: IP 192.168.1.1 opened 294 connections (possible scan/DoS)
+2026-07-07 23:47:42 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 141.9ms
+2026-07-07 23:47:47 | WARNING  | netpulse.alerts | ALERT [low] large_packet: Large packet detected (5702 bytes) from 104.18.32.47
+2026-07-07 23:47:47 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 161.8ms
+2026-07-07 23:47:51 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 144.1ms
+2026-07-07 23:48:06 | INFO     | netpulse.http | 127.0.0.1 "GET /api/dashboard" 200 145.2ms
+2026-07-07 23:48:07 | INFO     | netpulse.websocket | WebSocket client disconnected. Total clients: 0
+2026-07-07 23:48:07 | INFO     | netpulse.main | Shutting down NetPulse...
+2026-07-07 23:48:08 | INFO     | netpulse.capture | Packet capture stopped.

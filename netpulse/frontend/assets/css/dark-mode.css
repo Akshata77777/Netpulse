@@ -1,0 +1,48 @@
+/* ==========================================================================
+   Dark mode refinements
+   style.css already defines dark as the default theme via CSS variables,
+   with light mode as the [data-theme="light"] override. This file adds
+   dark-theme-specific polish that shouldn't apply to light mode.
+   ========================================================================== */
+
+:root,
+[data-theme="dark"] {
+  color-scheme: dark;
+}
+
+[data-theme="light"] {
+  color-scheme: light;
+}
+
+/* Custom scrollbars read better against the console-dark palette */
+[data-theme="dark"] ::-webkit-scrollbar,
+:root:not([data-theme]) ::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+[data-theme="dark"] ::-webkit-scrollbar-track,
+:root:not([data-theme]) ::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+[data-theme="dark"] ::-webkit-scrollbar-thumb,
+:root:not([data-theme]) ::-webkit-scrollbar-thumb {
+  background: var(--border-strong);
+  border-radius: 999px;
+}
+
+/* Chart.js canvases get a very subtle inner glow in dark mode to lift them
+   off the panel background without a hard border */
+[data-theme="dark"] .chart-canvas-wrap,
+:root:not([data-theme]) .chart-canvas-wrap {
+  filter: drop-shadow(0 0 18px rgba(51, 214, 221, 0.03));
+}
+
+/* Login/auth radial glows are tuned for dark backgrounds; soften on light */
+[data-theme="light"] .auth-page {
+  background:
+    radial-gradient(circle at 20% 20%, rgba(51,214,221,0.08), transparent 40%),
+    radial-gradient(circle at 80% 80%, rgba(139,124,246,0.08), transparent 40%),
+    var(--bg-app);
+}

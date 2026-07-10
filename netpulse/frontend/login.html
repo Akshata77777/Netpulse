@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sign in · NetPulse</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="stylesheet" href="assets/css/components.css" />
+  <link rel="stylesheet" href="assets/css/dark-mode.css" />
+</head>
+<body>
+  <div class="auth-page">
+    <div class="auth-card">
+      <div class="auth-brand">
+        <div class="brand-mark" style="width:34px;height:34px;"></div>
+        <div>
+          <div class="brand-name">NetPulse</div>
+          <span class="brand-tag">Traffic Monitoring Platform</span>
+        </div>
+      </div>
+
+      <!-- LOGIN PANEL -->
+      <div id="login-panel">
+        <h2 class="auth-title">Welcome back</h2>
+        <p class="auth-subtitle">Sign in to watch your network in real time.</p>
+        <div id="login-error" class="auth-error"></div>
+        <form id="login-form">
+          <div class="field">
+            <label for="login-username">Username</label>
+            <input type="text" id="login-username" name="username" autocomplete="username" required />
+          </div>
+          <div class="field">
+            <label for="login-password">Password</label>
+            <input type="password" id="login-password" name="password" autocomplete="current-password" required />
+          </div>
+          <button type="submit" class="btn btn-primary btn-block">Sign in</button>
+        </form>
+        <p class="auth-footer">Don't have an account? <a href="#" id="show-register">Create one</a></p>
+      </div>
+
+      <!-- REGISTER PANEL -->
+      <div id="register-panel" style="display:none;">
+        <h2 class="auth-title">Create your account</h2>
+        <p class="auth-subtitle">Set up access to the NetPulse dashboard.</p>
+        <div id="register-error" class="auth-error"></div>
+        <div id="register-success" class="auth-error" style="color: var(--accent-green); background: rgba(45,212,167,0.1); border-color: rgba(45,212,167,0.3);"></div>
+        <form id="register-form">
+          <div class="field">
+            <label for="register-username">Username</label>
+            <input type="text" id="register-username" name="username" autocomplete="username" required minlength="3" />
+          </div>
+          <div class="field">
+            <label for="register-email">Email</label>
+            <input type="email" id="register-email" name="email" autocomplete="email" required />
+          </div>
+          <div class="field">
+            <label for="register-password">Password</label>
+            <input type="password" id="register-password" name="password" autocomplete="new-password" required minlength="6" />
+          </div>
+          <button type="submit" class="btn btn-primary btn-block">Create account</button>
+        </form>
+        <p class="auth-footer">Already have an account? <a href="#" id="show-login">Sign in</a></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="assets/js/api.js"></script>
+  <script src="assets/js/utils.js"></script>
+  <script src="assets/js/auth.js"></script>
+</body>
+</html>
